@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Venta Fiat Strada 2015</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+      text-align: center;
+    }
+    header {
+      background: #c1121f;
+      color: white;
+      padding: 20px;
+    }
+    h1 {
+      margin: 0;
+    }
+    .car-info {
+      padding: 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+    .car-info p {
+      font-size: 18px;
+      margin: 8px 0;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 10px;
+      padding: 20px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+    .contact {
+      background: #eee;
+      padding: 20px;
+    }
+    .contact p {
+      margin: 6px 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🚗 Fiat Strada Working 2015</h1>
+    <h2>En venta - $12.000.000 ARS</h2>
+  </header>
+
+  <div class="car-info">
+    <p><b>Año:</b> 2015</p>
+    <p><b>Kilometraje:</b> 120.000 km</p>
+    <p><b>Estado:</b> Excelente, nada para hacerle</p>
+    <p><b>Extras:</b> GNC instalado, lona cubrecaja</p>
+    <p><b>Ubicación:</b> San Andrés de Giles, Buenos Aires</p>
+  </div>
+
+  <div class="gallery">
+    <!-- Subí tus fotos y reemplazá las rutas -->
+    <img src="foto1.jpg" alt="Foto del auto 1">
+    <img src="foto2.jpg" alt="Foto del auto 2">
+    <img src="foto3.jpg" alt="Foto del auto 3">
+  </div>
+
+  <div class="contact">
+    <h2>📞 Contacto</h2>
+    <p><b>Nombre:</b> Gonzalo</p>
+    <p><b>Teléfono:</b> 11-1234-5678</p>
+    <p><b>Email:</b> gonzalo@mail.com</p>
+  </div>
+</body>
+</html>
